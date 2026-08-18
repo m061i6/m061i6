@@ -61,3 +61,12 @@ with real division of labor, spec-driven workflows, cross-model code review, and
 >
 > Then: AI could write the code — but architecture and outcomes were on me.
 > Now: even the architecture is AI-proposed — but **the final call, and the outcomes, are still on me** 😎
+
+---
+
+## 🏅 Credentials & Learning
+
+[![Google Cloud Technical Series](./assets/google-cloud-technical-series.png)](https://www.credly.com/badges/0bc848c3-ed2e-47e5-adbc-f0881baaca76/public_url)
+
+**Google Cloud — Cloud Technical Series: Agentic AI Edition**  
+Hands-on training in AI development, automation & agent integration · [Verify Credential](https://www.credly.com/badges/0bc848c3-ed2e-47e5-adbc-f0881baaca76/public_url)
