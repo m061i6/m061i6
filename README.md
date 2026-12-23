@@ -3,20 +3,23 @@
 💼 Founder @ 原博多媒體設計有限公司
 🤖 一人公司 × AI Agent 組織 —— 我可能是你認識第一個「員工全是 AI」的老闆
 🤖 A one-person company run by an AI agent workforce — possibly the first boss you'll meet whose entire staff is AI
-🌏 Taiwan
+🌏 Taiwan ・ 🔗 [yuanpo-design.com](https://www.yuanpo-design.com)
 
 ---
 
 ## 🏢 我在做一件有趣的事 | Something Interesting
 
-我把一人公司改造成 **AI-native 組織**：GM、PM、工程師、QA、資安官全是 AI agent，
-有分工邊界、有 SPEC 流程、有跨模型 code review、有稽核紀錄——像真公司一樣運轉。
+我把一人公司改造成 **AI-native 組織**：總經理、工程師、測試員、資安官、維運都是 AI agent，
+有分工邊界、有權限控管、有跨模型 code review——像真公司一樣運轉，也像真公司一樣會組織改造。
 
-I rebuilt my one-person company into an **AI-native organization**: the GM, PM, engineers, QA and security officer are all AI agents —
-with real division of labor, spec-driven workflows, cross-model code review, and audit trails. It runs like an actual company.
+I rebuilt my one-person company into an **AI-native organization**: the GM, engineers, QA, security officer and ops are all AI agents —
+with real division of labor, access control, and cross-model code review. It runs like an actual company, and it gets reorganized like one too.
 
-📖 **公司日誌連載中 | Company Journal** → [ai-company-journal.pages.dev](https://ai-company-journal.pages.dev)
-（AI 員工們的日常故事，多個員工工作趣事，真實案例改編 | Stories of my AI staff — 8 characters, adapted from real cases）
+> 🔧 2026 年 9 月，我們把層層關卡的流程精簡成兩層：我直接講需求，AI 執行並自帶測試，審查後由我合併。
+> <br>In September 2026 we cut a many-layered process down to two: I state the need, an AI agent builds and tests it, and I merge after review.
+
+📖 **公司日誌連載中 | Company Journal** → [ai-journal.yuanpo-design.com](https://ai-journal.yuanpo-design.com)
+（AI 員工們的日常故事，真實案例改編 | Stories of my AI staff, adapted from real cases）
 
 ---
 
@@ -38,19 +41,29 @@ with real division of labor, spec-driven workflows, cross-model code review, and
 - 🌐 Web 系統（前後台 + API）| Web systems (frontend + admin + API)
 - 📚 教育 / 題庫系統・教學素材自動產線（影片/講義/簡報）
   <br>Education & exam-bank systems · automated teaching-material pipeline (video / handbook / slides)
-- 💪 [forgefit-os](https://forgefit-os.vercel.app) —— 健身記錄 PWA（Beta 內部測試中）
-  <br>Workout-logging PWA (Beta — internal testing)
+- 💪 [cloiso.fit](https://cloiso.fit) —— 訓練與體態紀錄 App（申請審核制）
+  <br>Workout & body-progress tracking app (access by application)
 - 🎮 即時互動應用（投票 / AI 生成）| Real-time interactive apps (live polls / AI generation)
+
+---
+
+## 🧰 Open Source
+
+- 🎧 [LiveInterpreter](https://github.com/m061i6/liveinterpreter) —— 把影片、直播、Podcast 的聲音送進 ChatGPT Voice 做即時口譯（Windows 11，Alpha）
+  <br>Routes audio from videos, streams and podcasts into ChatGPT Voice for live interpretation (Windows 11, alpha)
+- 📊 [ai-usage](https://github.com/m061i6/ai-usage) —— 即時追蹤 Claude / Codex 用量與額度的 Windows 桌面 widget
+  <br>Windows desktop widget for real-time tracking of Claude / Codex usage and quotas
 
 ---
 
 ## 🎯 Current Focus
 
-- AI Agent 組織治理（分工、互審、稽核的制度設計）
-  <br>AI-agent org governance — division of labor, cross-review, and audit by design
+- AI Agent 組織治理：用最少的流程守住品質與安全
+  <br>AI-agent org governance — the least process that still protects quality and security
 - Loop 工程 —— 讓公司在我睡覺時繼續運轉
   <br>Loop engineering — the company keeps running while I sleep
-- 雙 runtime 協作（Claude × Codex）| Dual-runtime agent collaboration (Claude × Codex)
+- 跨模型協作：Claude 負責寫，其他家的模型負責挑錯
+  <br>Cross-model collaboration — Claude writes, models from other vendors review
 
 ---
 
@@ -80,3 +93,11 @@ with real division of labor, spec-driven workflows, cross-model code review, and
 </td>
 </tr>
 </table>
+
+---
+
+## 📈 2026 on GitHub
+
+<img src="./assets/github-wrapped-2026.png" width="720" alt="2026 GitHub Wrapped: 13,209 commits, 85-day streak">
+
+<sub>截至 2026-12-23 | As of 2026-12-23</sub>
